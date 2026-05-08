@@ -1,0 +1,14 @@
+experiment_name: rebalance_cycle
+base_config: 2_backtesting/2.1_general_engine/configs/full_run_inv_vol.yaml
+notes: 'Single-factor sensitivity: rebalance cycle'
+grid:
+  trading_rules.rebalance_freq:
+  - M
+  position.weight_mode:
+  - equal
+  position.max_positions:
+  - 20
+  cost.commission:
+  - 0.001
+  cost.slippage:
+  - 0.0005

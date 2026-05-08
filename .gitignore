@@ -1,0 +1,28 @@
+﻿# Large raw data
+/data/
+
+# Large regenerated request outputs
+/1_data_request/1.1_OHLC/output/
+/1_data_request/1.2_SH.300/output/
+/1_data_request/1.3_trade_condition/output/
+
+# Large backtest outputs
+/2_backtesting/out/
+/2_backtesting/2.2_parameter_sensitivity/2.2.1_rebalance_cycle/output/
+/2_backtesting/2.2_parameter_sensitivity/2.2.2_topN/output/
+/2_backtesting/2.2_parameter_sensitivity/2.2.3_weight/output/
+/2_backtesting/2.2_parameter_sensitivity/2.2.4_commission_cost/output/
+/2_backtesting/2.2_parameter_sensitivity/2.2.5_slippage/output/
+
+# Common large binary artifacts
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.npy
+*.npz
+*.zip
+*.7z
+*.tar
+*.gz

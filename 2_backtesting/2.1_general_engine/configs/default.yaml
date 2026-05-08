@@ -1,0 +1,55 @@
+data:
+  factor_dir: "data/2015-2023dataset/synthesized_factors"
+  ohlc_dir: "1_data_request/1.1_OHLC/output/ohlc_daily_2015_2023"
+  trade_condition_dir: "1_data_request/1.3_trade_condition/output/trade_condition_daily_2015_2023"
+  benchmark_path: "1_data_request/1.2_SH.300/output/hs300_2015_2023/hs300_daily.csv"
+  factor_column: "IC-weighted synthesis factor"
+  start_date: "2015-01-05"
+  end_date: "2015-12-31"
+
+signal:
+  fast_period: 5
+  slow_period: 20
+  momentum_period: 10
+  entry_threshold: 0.0
+  exit_threshold: 0.0
+  factor_direction: "top"
+
+position:
+  weight_mode: "equal"
+  vol_lookback: 20
+  order_pct: 0.20
+  max_positions: 20
+  max_weight_per_stock: 0.20
+  batch_mode: false
+  batch_parts: 1
+
+cost:
+  commission: 0.001
+  slippage: 0.0005
+  stamp_duty: 0.001
+
+risk:
+  stop_loss: 0.10
+  take_profit: 0.20
+  trailing_stop: 0.08
+  max_drawdown_stop: 0.25
+
+trading_rules:
+  allow_reverse: false
+  min_hold_days: 3
+  cooldown_days: 2
+  rebalance_freq: "M"
+  signal_lag: 1
+  use_can_buy_sell: true
+
+engine:
+  initial_cash: 1000000.0
+  benchmark_code: "000300.SH"
+  exec_price: "close"
+
+output:
+  out_root: "2_backtesting/out"
+  save_orders: true
+  save_positions_daily: true
+  save_plot: true

@@ -1,0 +1,9 @@
+experiment_name: weight
+base_config: "2_backtesting/2.1_general_engine/configs/full_run_inv_vol.yaml"
+notes: "Single-factor sensitivity: weight mode"
+grid:
+  position.weight_mode: ["equal", "inv_vol", "risk_parity"]
+  position.max_positions: [20]
+  trading_rules.rebalance_freq: ["M"]
+  cost.commission: [0.001]
+  cost.slippage: [0.0005]

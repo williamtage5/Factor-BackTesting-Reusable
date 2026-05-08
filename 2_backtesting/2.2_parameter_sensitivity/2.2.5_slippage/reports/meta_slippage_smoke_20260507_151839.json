@@ -1,0 +1,25 @@
+{
+  "experiment_name": "slippage_smoke",
+  "run_tag": "slippage_smoke_20260507_151839",
+  "base_config": "E:\\Goldman Sachs\\20260504_mission\\Factor BackTesting Modified\\2_backtesting\\2.1_general_engine\\configs\\full_run_inv_vol.yaml",
+  "grid": {
+    "cost.slippage": [
+      0.0005
+    ],
+    "position.weight_mode": [
+      "equal"
+    ],
+    "position.max_positions": [
+      20
+    ],
+    "trading_rules.rebalance_freq": [
+      "M"
+    ],
+    "cost.commission": [
+      0.001
+    ]
+  },
+  "notes": "smoke run for 2.2 framework",
+  "n_runs": 1,
+  "summary_csv": "E:\\Goldman Sachs\\20260504_mission\\Factor BackTesting Modified\\2_backtesting\\2.2_parameter_sensitivity\\2.2.5_slippage\\reports\\summary_all_slippage_smoke_20260507_151839.csv"
+}
